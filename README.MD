@@ -208,7 +208,7 @@ Working remotely with international teams requires zero downtime, reliable infra
 
 **Open to remote backend, full-stack, and distributed systems engineering roles — available immediately.**
 
-<a href="mailto:acharyabishal172@gmail.com" target="_blank" rel="noopener noreferrer">acharyabishal172@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/bishal-acharya-47603b269/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/BishalAcharya37" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="mailto:acharyabishal850@gmail.com" target="_blank" rel="noopener noreferrer">acharyabishal172@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/bishal-acharya-47603b269/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/BishalAcharya37" target="_blank" rel="noopener noreferrer">GitHub</a>
 
 
 </div>
